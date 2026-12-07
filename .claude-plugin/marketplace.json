@@ -1,0 +1,32 @@
+{
+  "name": "brentmitchell25",
+  "owner": {
+    "name": "Brent Mitchell"
+  },
+  "metadata": {
+    "description": "Comprehensive mise skill for Claude Code covering the full mise ecosystem: tasks, dev tools, environments, hooks, daemons, diagnostics, machine bootstrap, and configuration.",
+    "repository": "https://github.com/brentmitchell25/mise-plugin",
+    "license": "MIT"
+  },
+  "plugins": [
+    {
+      "name": "mise",
+      "description": "Use when working with mise - creating or editing mise.toml, .mise.toml, mise.local.toml, or file tasks; defining tasks and their usage-spec arguments; managing dev tools, backends, and lockfiles; configuring environments, secrets, hooks, daemons, sandboxing, or settings; machine bootstrap and dotfiles; monorepo workspaces; or running any mise CLI command.",
+      "source": "./",
+      "category": "development",
+      "keywords": [
+        "mise",
+        "tasks",
+        "task-runner",
+        "devtools",
+        "toml",
+        "build-system",
+        "developer-environment",
+        "daemons",
+        "bootstrap",
+        "dotfiles"
+      ],
+      "version": "2.17.0"
+    }
+  ]
+}
